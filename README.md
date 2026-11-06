@@ -1,7 +1,7 @@
 # Course-Reservation-and-Exam-registration-systems
 
-# Reg No:
-# Name:
+# Reg No: 212225220107
+# Name: SUJAL DAS
 # Date:
 
 
@@ -40,6 +40,7 @@ Specifying the context and requirements of a system
 → Modeling the basic flow of events in a sina use case.
 
 
+<img width="1920" height="1200" alt="Screenshot 2026-10-21 114813" src="https://github.com/user-attachments/assets/f05de350-58c8-420f-b2f7-f366864ad895" />
 
 
 
@@ -59,6 +60,7 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
+<img width="1920" height="1200" alt="Screenshot 2026-10-29 141739" src="https://github.com/user-attachments/assets/76d7aacf-1d1d-43b5-a4fe-108be1556dc0" />
 
 
 # COMMUNICTION DIAGRAM:
@@ -68,6 +70,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
 
+<img width="1920" height="1200" alt="Screenshot 2026-10-31 085216" src="https://github.com/user-attachments/assets/7560b8ff-b6f8-4d1b-9832-7a09aa21d3ca" />
 
 
 # PACKAGE DIAGRAM:
@@ -80,6 +83,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+<img width="1920" height="1200" alt="Screenshot 2026-11-04 143151" src="https://github.com/user-attachments/assets/b9e32460-30cb-4181-949d-0740f209ce41" />
 
 
 
@@ -98,6 +102,7 @@ Demonstrate the logic of an algorithm.
 Describe the steps performed in a UML use case.
 
 
+<img width="1902" height="1122" alt="Screenshot 2026-10-24 095348" src="https://github.com/user-attachments/assets/738b41a0-3e98-4110-9d21-06a63b4a589a" />
 
 
 
@@ -118,6 +123,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 
 Plan and understand the detailed functionality of an existing or future scenario.
 
+<img width="1920" height="1200" alt="Screenshot 2026-11-04 143339" src="https://github.com/user-attachments/assets/1106d1a8-d86b-4389-a2b7-1a96b5427ba3" />
 
 
 
