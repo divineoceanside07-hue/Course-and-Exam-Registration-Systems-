@@ -1,8 +1,8 @@
 # Course-Reservation-and-Exam-registration-systems
 
-# Reg No:
-# Name:
-# Date:
+# Reg No: 212225040423
+# Name: SRI RAM M
+# Date: 28.11.2026
 
 
 # AIM:
@@ -41,6 +41,7 @@ Specifying the context and requirements of a system
 
 
 
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/ed6c032e-d041-4a23-bc4d-8f95a6e4258a" />
 
 
 
@@ -59,6 +60,7 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/eec1f403-5899-4e6c-a37b-e26e2fb604d5" />
 
 
 # COMMUNICTION DIAGRAM:
@@ -68,6 +70,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
 
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/43bd80d5-d629-48c0-82cf-28527c258ff4" />
 
 
 # PACKAGE DIAGRAM:
@@ -79,6 +82,7 @@ organization of the layered architecture within any UML classifier, such as a so
 A well-designed package diagram provides numerous benefits to those looking to create a visualization of their UML system or project.
 
 
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/6d760bf6-f329-47f9-aac8-e9de36d7d1d1" />
 
 
 
@@ -97,6 +101,7 @@ Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
 
+<img width="1902" height="1122" alt="image" src="https://github.com/user-attachments/assets/20ddcfb4-07dd-466d-9a50-63b22c735069" />
 
 
 
@@ -120,6 +125,7 @@ Plan and understand the detailed functionality of an existing or future scenario
 
 
 
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/fc142fc3-2dc2-4e48-a7a0-21cb3174197e" />
 
 
 
