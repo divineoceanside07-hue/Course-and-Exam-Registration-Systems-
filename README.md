@@ -42,10 +42,6 @@ Specifying the context and requirements of a system
 #### DIAGRAM:
 <img width="1920" height="1200" alt="Screenshot 2026-10-21 114813" src="https://github.com/user-attachments/assets/f05de350-58c8-420f-b2f7-f366864ad895" />
 
-
-
-
-
 # CLASS DIAGRAM
 
 The Unified Modeling Language (UML) can help you model systems in various ways. One of the more popular types in UML is the class diagram. Popular
@@ -60,8 +56,8 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 #### DIAGRAM:
-<img width="1920" height="1200" alt="Screenshot 2026-10-29 141739" src="https://github.com/user-attachments/assets/76d7aacf-1d1d-43b5-a4fe-108be1556dc0" />
 
+<img width="1920" height="1200" alt="Screenshot 2026-10-29 141739" src="https://github.com/user-attachments/assets/76d7aacf-1d1d-43b5-a4fe-108be1556dc0" />
 
 # COMMUNICTION DIAGRAM:
 
@@ -72,7 +68,6 @@ Communication diagrams offer benefits similar to sequence diagrams, but they wil
 #### DIAGRAM:
 <img width="1920" height="1200" alt="Screenshot 2026-10-31 085216" src="https://github.com/user-attachments/assets/7560b8ff-b6f8-4d1b-9832-7a09aa21d3ca" />
 
-
 # PACKAGE DIAGRAM:
 
 Package diagrams are structural diagrams used to show the organization and arrangement of various model elements in the form of packages. A package is a grouping of related UML elements, such as diagrams, documents, classes, or even other packages. Each element is nested within the package, which is depicted as a file folder within the diagram, then arranged hierarchically within the diagram. Package diagrams are most commonly used to provide a visual
@@ -81,13 +76,8 @@ organization of the layered architecture within any UML classifier, such as a so
 
 A well-designed package diagram provides numerous benefits to those looking to create a visualization of their UML system or project.
 
-
 #### DIAGRAM:
 <img width="1920" height="1200" alt="Screenshot 2026-11-04 143151" src="https://github.com/user-attachments/assets/b9e32460-30cb-4181-949d-0740f209ce41" />
-
-
-
-
 
 # ACTIVITY DIAGRAM:
 
@@ -103,8 +93,6 @@ Describe the steps performed in a UML use case.
 
 #### DIAGRAM:
 <img width="1902" height="1122" alt="Screenshot 2026-10-24 095348" src="https://github.com/user-attachments/assets/738b41a0-3e98-4110-9d21-06a63b4a589a" />
-
-
 
 # SEQUENCE DIAGRAM
 
@@ -125,10 +113,6 @@ Plan and understand the detailed functionality of an existing or future scenario
 
 #### DIAGRAM:
 <img width="1920" height="1200" alt="Screenshot 2026-11-04 143339" src="https://github.com/user-attachments/assets/1106d1a8-d86b-4389-a2b7-1a96b5427ba3" />
-
-
-
-
 
 # RESULT
 
